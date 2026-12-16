@@ -1,0 +1,19 @@
+print("HISTORIA DE NAVIDAD")
+print("Es Nochebuena y Daniel está decorando el árbol de Navidad.")
+print("De repente, escucha un ruido en la chimenea.")
+
+decision = input("¿Qué haces? (mirar/esconderse): ")
+
+if decision == "mirar":
+print("¡Es Papá Noel! Ha llegado para repartir los regalos.")
+decision2 = input("¿Qué haces? (saludar/ayudar): ")
+
+if decision2 == "saludar":
+    print("Papá Noel te saluda y te entrega un regalo.")
+else:
+    print("Ayudas a Papá Noel a repartir los regalos.")
+else:
+print("Te escondes detrás del sofá y esperas en silencio.")
+
+print("¡FELIZ NAVIDAD!")
+print("FIN DE LA HISTORIA")
